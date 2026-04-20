@@ -1,0 +1,14 @@
+{
+  "name": "vendor-toolkit-test-flight2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "app",
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "node app/index.js",
+    "test": "node --test"
+  }
+}
