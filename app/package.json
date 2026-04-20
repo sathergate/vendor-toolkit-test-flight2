@@ -1,0 +1,16 @@
+{
+  "name": "demo-node-service",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "croncall": "file:../packages/croncall",
+    "flagpost": "file:../packages/flagpost",
+    "gatehouse": "file:../packages/gatehouse",
+    "notifykit": "file:../packages/notifykit",
+    "ratelimit-next": "file:../packages/ratelimit-next",
+    "searchcraft": "file:../packages/searchcraft",
+    "shutterbox": "file:../packages/shutterbox",
+    "vaultbox": "file:../packages/vaultbox"
+  }
+}
